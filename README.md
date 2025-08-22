@@ -2,6 +2,7 @@
 
 A QR code generation MCP server implemented using FastMCP, supporting text-to-QR code conversion with base64 encoding output.
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/2niuhe/qrcode_mcp)](https://archestra.ai/mcp-catalog/2niuhe__qrcode_mcp)
 <a href="https://glama.ai/mcp/servers/@2niuhe/qrcode_mcp">
   <img width="380" height="200" src="https://glama.ai/mcp/servers/@2niuhe/qrcode_mcp/badge" />
 </a>
